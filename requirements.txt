@@ -1,0 +1,9 @@
+streamlit
+opencv-python
+deepface
+numpy
+pandas
+sqlalchemy
+passlib[bcrypt]
+python-dotenv
+faiss-cpu        # optional; if it fails, remove/comment this line and we'll use fallback
